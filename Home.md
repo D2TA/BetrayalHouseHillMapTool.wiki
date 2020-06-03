@@ -3,6 +3,14 @@ The purpose of this tool is build a working/functional web game of the board gam
 
 [Click here to try out the Map Assist Tool](https://d2ta.github.io/BetrayalHouseHillMapTool/gridMap.html) 
 
+Tools used
+- [ ] JavaScript
+- [ ] JQuery
+- [ ] CSS
+- [ ] HTML
+
+***
+
 > Patch 0.1: 2020-06-02
 > - Working Game Board
 > - Randomized Character Portrait
